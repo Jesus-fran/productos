@@ -1,5 +1,5 @@
 <div class="footer">
-    <span class="d-block p-1 line-foot text-white"></span>
+    <span class="d-block p-5 line-foot text-white"></span>
 
     <div class="container">
         <div class="row gy-3">
@@ -7,7 +7,7 @@
                 <h5>Redes sociales</h5>
             </div>
         </div>
-        <br>
+        <br><br>
 
         <div class="row">
 
@@ -33,7 +33,7 @@
             </div>
 
         </div>
-        <br>
+        <br><br>
         <div class="row gy-3">
             <div class="col text-center text-dark">
                 <h5>
@@ -41,7 +41,7 @@
                 </h5>
             </div>
         </div>
-        <br>
+        <br><br>
         <div class="row">
 
             <div class="col">

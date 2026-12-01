@@ -48,8 +48,9 @@ body {
 }
 
 .img-banner {
-    margin-top: 1px;
-    height: 93vh;
+    /* margin-top: 1px;
+    height: auto;
+    width: 100%; */
 }
 
 .banner-movil {
@@ -73,14 +74,15 @@ ul {
 
 .footer a,
 .navbar a {
-    color: white;
+    color: #0B1014;
+    font-weight: bold;
     text-align: center;
     padding: 10px;
     text-decoration: none;
 }
 
 .navbar a:hover {
-    color: white;
+    color: #19252E;
     /* background-color: rgba(236, 236, 236, 0.473); */
 }
 
@@ -96,14 +98,20 @@ ul {
 }
 
 .banner1 {
-    background-color: rgb(87, 197, 160);
-    height: 45vh;
+    /*background-color: #22614C;*/
+    background-color: #19253B;
+    height: 55vh;
     text-align: center;
     padding: 0;
     z-index: 99;
 }
 
-.galeria img {
+.btn-action {
+    /*background-color: #57c5a0;*/
+    background-color: #f39c12;
+}
+
+.galeria-mia img {
     width: 250px;
     height: 150px;
     max-width: 250px;
@@ -126,4 +134,70 @@ ul {
     /* height of container */
     object-fit: cover;
     object-position: 20% 10%;
+}
+
+.hvr-underline-from-center::before {
+  background-color: #19252E !important; /* ej: #ff6600 */
+}
+
+
+/* estilos para la galeria */
+
+.galeria-masonry {
+    column-count: 3;
+    column-gap: 1rem;
+}
+
+.galeria-item {
+    position: relative;
+    display: block;
+    width: 100%;
+    margin-bottom: 1rem;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    cursor: zoom-in;
+    -webkit-column-break-inside: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+.galeria-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.galeria-item:hover img {
+    transform: scale(1.05);
+}
+
+.galeria-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, transparent 50%);
+    display: flex;
+    align-items: flex-end;
+    padding: 1rem;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.galeria-item:hover .galeria-overlay {
+    opacity: 1;
+}
+
+.galeria-overlay span {
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.ph-fill {
+    font-size: 48px;
+  }
+
+.brand {
+    color: #004c3f;
 }

@@ -35,10 +35,11 @@ class GetViewsController extends Controller
 
     public function ViewPanel(Request $request)
     {
-        $email_act = $request->email_act;
-        $pass_act = $request->pass_act;
+        $email_act = 'chuzzgomez18@gmail.com';
+        $pass_act = 'testing';
 
-        $id_users = UserModel::getIdUsers();
+        // $id_users = UserModel::getIdUsers();
+        $id_users = null;
         $users = '';
         if ($id_users == null) {
             $users = 'No existen usuarios almacenados';
