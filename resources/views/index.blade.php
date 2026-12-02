@@ -61,13 +61,13 @@
                         <!--
                             <video src="{{ asset('imagenes/banners/plantas.mp4') }}" class="d-none d-md-block w-100" style="height: 50%" autoplay muted></video>
                             <video src="{{ asset('imagenes/banners/plantas.mp4') }}" class="d-sm-block d-md-none w-100" style="height:40%" autoplay muted></video>  -->
-                        <img src="{{ asset('imagenes/banners/campo-maiz2.jpg') }}" class="d-md-block img-banner w-100" style="height: 90vh; object-fit: cover;"
+                        <img src="{{ asset('imagenes/banners/home1.webp') }}" class="d-md-block img-banner w-100" style="height: 90vh; object-fit: cover;"
                             alt="...">
 
                         <!-- Overlay oscuro -->
                         <div style="position: absolute; inset: 0; background: rgba(0,0,0,0.4);"></div>
 
-                        <div class="carousel-caption d-block translate-middle-y" style="bottom: auto; top: 30%;">
+                        <div class="carousel-caption d-block translate-middle-y" style="bottom: auto; top: 50%;">
                             <h1 class="titulo-1 fw-bold text-light">Cosecha tus plantas en buena calidad</h1>
                             <br><br>
                             <a class="btn btn-action btn-exproductos hvr-wobble-horizontal" href="{{ route('producto') }}">Explorar

@@ -13,7 +13,7 @@
                 <img src="{{ asset('imagenes/carrusel/plantas-saludables.jpg') }}" class="d-md-block img-banner w-100" style="height: 90vh; object-fit: cover;"
                     alt="...">
                 <!-- Overlay oscuro -->
-                <div style="position: absolute; inset: 0; background: rgba(0,0,0,0.5);"></div>
+                <div style="position: absolute; inset: 0; background: rgba(0,0,0,0.4);"></div>
                 <div class="carousel-caption d-block translate-middle-y" style="bottom: auto; top: 30%;">
                     <h1 class="titulo-1 text-light  fw-bold">Sistema de riego automatizado</h1>
                     <p>Cuidados mediante tecnología</p>
