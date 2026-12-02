@@ -144,8 +144,21 @@ ul {
 /* estilos para la galeria */
 
 .galeria-masonry {
-    column-count: 3;
+    column-count: 2;
     column-gap: 1rem;
+}
+
+
+@media (max-width: 767px) {
+    .galeria-masonry {
+        column-count: 1;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .galeria-masonry {
+        column-count: 2;
+    }
 }
 
 .galeria-item {

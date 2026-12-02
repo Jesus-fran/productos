@@ -10,7 +10,7 @@
         </div>
         <div class="carousel-inner">
             <div class="carousel-item active" data-bs-interval="5000">
-                <img src="{{ asset('imagenes/carrusel/plantas-saludables.jpg') }}" class="d-none d-md-block img-banner w-100" style="height: 90vh; object-fit: cover;"
+                <img src="{{ asset('imagenes/carrusel/plantas-saludables.jpg') }}" class="d-md-block img-banner w-100" style="height: 90vh; object-fit: cover;"
                     alt="...">
                 <!-- Overlay oscuro -->
                 <div style="position: absolute; inset: 0; background: rgba(0,0,0,0.5);"></div>
@@ -20,7 +20,7 @@
                 </div>
             </div>
             <div class="carousel-item">
-                <img src="{{ asset('imagenes/carrusel/img2.jpg') }}" class="d-none d-md-block img-banner w-100" style="height: 90vh; object-fit: cover;"
+                <img src="{{ asset('imagenes/carrusel/img2.jpg') }}" class="d-md-block img-banner w-100" style="height: 90vh; object-fit: cover;"
                     alt="...">
                 <!-- Overlay oscuro -->
                 <div style="position: absolute; inset: 0; background: rgba(0,0,0,0.5);"></div>

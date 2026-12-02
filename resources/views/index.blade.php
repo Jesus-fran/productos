@@ -61,7 +61,7 @@
                         <!--
                             <video src="{{ asset('imagenes/banners/plantas.mp4') }}" class="d-none d-md-block w-100" style="height: 50%" autoplay muted></video>
                             <video src="{{ asset('imagenes/banners/plantas.mp4') }}" class="d-sm-block d-md-none w-100" style="height:40%" autoplay muted></video>  -->
-                        <img src="{{ asset('imagenes/banners/campo-maiz2.jpg') }}" class="d-none d-md-block img-banner w-100" style="height: 90vh; object-fit: cover;"
+                        <img src="{{ asset('imagenes/banners/campo-maiz2.jpg') }}" class="d-md-block img-banner w-100" style="height: 90vh; object-fit: cover;"
                             alt="...">
 
                         <!-- Overlay oscuro -->
@@ -76,10 +76,10 @@
                         </div>
                     </div>
                     <div class="carousel-item" data-bs-interval="3000">
-                        <img src="{{ asset('imagenes/banners/hombre-en-maiz.jpeg') }}" class="d-none d-md-block img-banner w-100" style="height: 90vh; object-fit: cover;"
+                        <img src="{{ asset('imagenes/banners/hombre-en-maiz.jpeg') }}" class="d-md-block img-banner w-100" style="height: 90vh; object-fit: cover;"
                             alt="...">
-                        <img src="{{ asset('imagenes/banners/home2.webp') }}"
-                            class="d-sm-block d-md-none w-100 banner-movil" alt="...">
+                        <!-- <img src="{{ asset('imagenes/banners/home2.webp') }}"
+                            class="d-sm-block d-md-none w-100 banner-movil" alt="..."> -->
                         <!-- Overlay oscuro -->
                         <div style="position: absolute; inset: 0; background: rgba(0,0,0,0.4);"></div>
                         <div class="carousel-caption d-block translate-middle-y" style="bottom: auto; top: 60%;">
@@ -89,10 +89,10 @@
                         </div>
                     </div>
                     <div class="carousel-item" data-bs-interval="3000">
-                        <img src="{{ asset('imagenes/banners/dron-volando3.jpg') }}" class="d-none d-md-block img-banner w-100" style="height: 90vh; object-fit: cover;"
+                        <img src="{{ asset('imagenes/banners/dron-volando3.jpg') }}" class="d-md-block img-banner w-100" style="height: 90vh; object-fit: cover;"
                             alt="...">
-                        <img src="{{ asset('imagenes/banners/dron.jpg') }}"
-                            class="d-sm-block d-md-none w-100 banner-movil" alt="...">
+                        <!-- <img src="{{ asset('imagenes/banners/dron.jpg') }}"
+                            class="d-sm-block d-md-none w-100 banner-movil" alt="..."> -->
 
                         <!-- Overlay oscuro -->
                         <div style="position: absolute; inset: 0; background: rgba(0,0,0,0.4);"></div>
@@ -110,7 +110,7 @@
         <div class="container">
             <br><br><br>
             <div class="row bg-light hvr-sink">
-                <div class="col-md-12 col-sm-12 offset-md-0 text-center">
+                <div class="col-md-12 col-sm-12 offset-md-0 text-sm-start text-md-center">
                     <div class="card border-0">
                         <div class="card-body">
                             <h4 class="titulo-1 fw-bold">EcoTic es una empresa dedicada a la innovación en la agricultura
@@ -125,7 +125,7 @@
             <br><br><br><br><br>
 
         </div>
-        <div class="row no-padding align-items-center">
+        <div class="row no-padding align-items-center gy-5">
             <div class="col-md-6 col-sm-6 hvr-sink">
                 <img src="{{ asset('imagenes/banners/arduino.webp') }}" class="img-fluid" alt=""
                     srcset="">
@@ -134,12 +134,8 @@
                 <h5 class="titulo-1 fw-bold">Gestiona de manera eficiente tus cosechas</h5>
                 <p class="font-contenido">Lleva el registro de cada cosecha en un único lugar con nuestra app.
                     Tendrás toda la información disponible y actualizada desde cualquier dispositivo con interfaz gráfica.</p>
-                <br>
-                <br>
-                <br>
-                <br>
                 <h5 class="titulo-1 fw-bold ">La comodidad de consultar tus datos en tiempo real</h5>
-                <p class="font-contenido">Con nuestra app accederás rápidamente a la información completa de cada cosecha gracias a sensores especiales.</p>
+                <p class=" font-contenido">Con nuestra app accederás rápidamente a la información completa de cada cosecha gracias a sensores especiales.</p>
             </div>
             <div class="col-md-5 col-sm-6 hvr-forward">
                 <h5 class="titulo-1 fw-bold">Aumenta tu productividad y seguridad</h5>
@@ -166,7 +162,7 @@
         <br><br><br><br>
         <div class="container">
             <div class="row">
-                <div class="col-md-12 col-sm-12 offset-md-0 text-center">
+                <div class="col-md-12 col-sm-12 offset-md-0 text-sm-start text-md-center">
                     <div class="card border-0">
                         <div class="card-body">
                             <h4 class="titulo-1 fw-bold">Nos enfocamos en el desarrollo de software innovador y fiable para la agricultura, mediante el uso de
